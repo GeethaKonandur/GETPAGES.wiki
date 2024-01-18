@@ -1,7 +1,10 @@
 # [Mentoring Matters](https://mentoring-matters.com/)
-## EXPERT COACHING MEASURABLE
-### COACHING FOR BUSINESS OUTCOMES
+### EXPERT COACHING MEASURABLE
+#### COACHING FOR BUSINESS OUTCOMES
+# Table of Contents
+1. [About](#welcome-to-the-mentoring-matters)
 
+2. [Our Solutions](#our-solutions)
 ####  Welcome to the Mentoring Matters
 
 > > Mentoring Matters is a platform for business leaders across industries who aspire to achieve their larger goals through professional and personal growth using business coaching. We are recognised for our strong desire to make a difference in the careers of professionals. Our expert panel of certified coaches empower individuals with key skills to help them outperform in their career. We offer personalised coaching solutions for leaders at all levels - CXOs, senior leaders, and mid-level executives - to accomplish outstanding business outcomes.
@@ -20,3 +23,6 @@
 |Coaching for Senior Leaders|Young Leaders|
 |Stepping into Leadership Roles|Diversity Initiatives|
 |Your custom coaching solution|Your custom coaching solution|
+***
+
+
